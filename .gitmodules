@@ -1,0 +1,8 @@
+[submodule "mavlink-gbp-release"]
+	path = mavlink-gbp-release
+	url = https://github.com/acfly-tech/mavlink-gbp-release.git
+	branch = acfly/release/humble/mavlink
+[submodule "mavros-release"]
+	path = mavros-release
+	url = https://github.com/acfly-tech/mavros-release.git
+	branch = acfly/release/humble/mavros
